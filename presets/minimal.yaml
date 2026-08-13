@@ -1,0 +1,8 @@
+# Minimal preset: persona + sandboxed bash. No filesystem tools, no skills.
+name: minimal
+sandbox: workspace-write
+approval: allow
+plugins:
+  - persona
+  - sandbox
+  - bash

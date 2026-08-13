@@ -1,0 +1,14 @@
+# Standard preset: coding surface + fail-closed approval + skills + subagent.
+name: standard
+sandbox: workspace-write
+approval: ask
+plugins:
+  - persona
+  - sandbox
+  - bash
+  - fs
+  - deny_rm
+  - fail_closed
+  - approval
+  - skills
+  - subagent

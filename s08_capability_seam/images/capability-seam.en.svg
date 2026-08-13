@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 260" width="840" height="260" role="img">
+  <rect width="840" height="260" fill="#f8fafc"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#374151"/>
+    </marker>
+  </defs><rect x="40" y="40" width="240" height="80" rx="10" fill="#ffffff" stroke="#0f766e" stroke-width="1.5"/>
+  <text x="160.0" y="0" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#111827"><tspan x="160.0" y="72.0">Definition</tspan><tspan x="160.0" y="88.0">ctx.shell.run()</tspan></text><rect x="300" y="40" width="240" height="80" rx="10" fill="#ffffff" stroke="#111827" stroke-width="1.5"/>
+  <text x="420.0" y="0" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#111827"><tspan x="420.0" y="72.0">Provider</tspan><tspan x="420.0" y="88.0">LocalShell / SandboxShell</tspan></text><rect x="560" y="40" width="240" height="80" rx="10" fill="#ffffff" stroke="#111827" stroke-width="1.5"/>
+  <text x="680.0" y="0" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#111827"><tspan x="680.0" y="72.0">Consumer</tspan><tspan x="680.0" y="88.0">tool_bash</tspan></text><rect x="40" y="160" width="760" height="70" rx="10" fill="#ffffff" stroke="#111827" stroke-width="1.5"/>
+  <text x="420.0" y="195.0" dominant-baseline="middle" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" fill="#111827">Swap the provider, move the world. tool_bash does not change.</text>
+</svg>

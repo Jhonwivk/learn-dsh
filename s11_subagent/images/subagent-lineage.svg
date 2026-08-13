@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 270" width="840" height="270" role="img">
+  <rect width="840" height="270" fill="#f8fafc"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#374151"/>
+    </marker>
+  </defs><rect x="40" y="50" width="340" height="90" rx="10" fill="#ffffff" stroke="#0f766e" stroke-width="1.5"/>
+  <text x="210.0" y="0" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#111827"><tspan x="210.0" y="87.0">父 log</tspan><tspan x="210.0" y="103.0">user/message + lineage 事件</tspan></text><rect x="460" y="50" width="340" height="90" rx="10" fill="#ffffff" stroke="#111827" stroke-width="1.5"/>
+  <text x="630.0" y="0" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#111827"><tspan x="630.0" y="87.0">子 log = []</tspan><tspan x="630.0" y="103.0">只有任务，看不见父历史</tspan></text><rect x="40" y="170" width="760" height="70" rx="10" fill="#ffffff" stroke="#111827" stroke-width="1.5"/>
+  <text x="420.0" y="205.0" dominant-baseline="middle" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" fill="#111827">连接只有 subagent/start 和 subagent/end。scope 不继承。</text>
+</svg>
